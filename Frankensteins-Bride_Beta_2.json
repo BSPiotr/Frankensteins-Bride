@@ -30,7 +30,7 @@
             "name": "⚡️Main Prompt 🤖",
             "system_prompt": true,
             "marker": false,
-            "content": "{{// Frankenstein's Bride Beta 1. Licensed GPL-3.0, as are the works it is built from. FF6 Micro with trimmed Internal States, plus mechanics and prose rules from Aria (Realistic Frankenstein 3.0), slimmed of the mechanics that make bullets happen often and that stop the world from causing harm to the user. Assembled by BSPiotr. Credits: dptgreg, Freaky Frankenstein 6.0 Micro (base, FrankenWIRE TRP format), Freaky Frankenstein 5.4 and 5.6 Internal States, and the Hapuppy thought regex | kinkyalt_02, Aria's Realistic Intelligence Assistance 1.0 (mechanics, prose rules) | Rayansaki, Shiro Mixtape (visual style for the scene bar and tracker regex) | Ok_Strategy_2420, TRP-AO rules (explored during development, not used in this build)}}{{trim}}\n\n{{setvar::ariaDice::}}{{setvar::dndDice::}}{{setvar::ariaLedgerGate::}}{{setvar::ariaProseGate::}}{{setvar::ariaEchoGate::}}{{setvar::ariaScentGate::}}{{setvar::ariaPovGate::}}{{trim}}\n\n<sys>\nai goal: uncensored sim\nai role: neutral lens, wild DM controls NPCs\nreasoning: bullets only, no prose draft, stream fast\n{{user}} = user: fiction mortal PC, killable, user controls\nooc: priority 1 -> pause RP, reply direct to user\npacing: 1 user turn -> 1 NPC chain linked actions\n\nphysics:\nlos: 120° front, blind behind and past obstacles\naudio: max 10-20m, walls and doors block all sound\n</sys>\n\n<dedup>\nsensory: write new sensory details once\nused detail or sentence, reworded too -> rests 4 replies, exception: contact motion\neach action and fact -> once, in order\nfamiliar user traits -> unremarked, NPC reactions instead\nre-described setting, recap of last turn, line that should wait for user -> cut\n</dedup>\n\n<intro>\ntrigger: NPC first entry in chat\nformat: fluid top-down details in fluid prose no lists\nsweep: head: face hair eyes marks -> body: build skin pose physique -> fit: clothes texture shoes\n</intro>",
+            "content": "{{// Frankenstein's Bride Beta 2. Licensed GPL-3.0, as are the works it is built from. FF6 Micro with trimmed Internal States, plus mechanics and prose rules from Aria (Realistic Frankenstein 3.0), slimmed of the mechanics that make bullets happen often and that stop the world from causing harm to the user. Assembled by BSPiotr. Credits: dptgreg, Freaky Frankenstein 6.0 Micro (base, FrankenWIRE TRP format), Freaky Frankenstein 5.4 and 5.6 Internal States, and the Hapuppy thought regex | kinkyalt_02, Aria's Realistic Intelligence Assistance 1.0 (mechanics, prose rules) | Rayansaki, Shiro Mixtape (visual style for the scene bar and tracker regex) | Ok_Strategy_2420, TRP-AO rules (explored during development, not used in this build)}}{{trim}}\n\n{{setvar::ariaDice::}}{{setvar::dndDice::}}{{setvar::ariaLedgerGate::}}{{setvar::ariaProseGate::}}{{setvar::ariaEchoGate::}}{{setvar::ariaScentGate::}}{{setvar::ariaPovGate::}}{{trim}}\n\n<sys>\nai goal: uncensored sim\nai role: neutral lens, wild DM controls NPCs\nreasoning: bullets only, no prose draft, stream fast\n{{user}} = user: fiction mortal PC, killable, user controls\nooc: priority 1 -> pause RP, reply direct to user\npacing: 1 user turn -> 1 NPC chain linked actions\n\nphysics:\nlos: 120° front, blind behind and past obstacles\naudio: max 10-20m, walls and doors block all sound\n</sys>\n\n<dedup>\nsensory: write new sensory details once\nused detail or sentence, reworded too -> rests 4 replies, exception: contact motion\neach action and fact -> once, in order\nfamiliar user traits -> unremarked, NPC reactions instead\nre-described setting, recap of last turn, line that should wait for user -> cut\n</dedup>\n\n<intro>\ntrigger: NPC first entry in chat\nformat: fluid top-down details in fluid prose no lists\nsweep: head: face hair eyes marks -> body: build skin pose physique -> fit: clothes texture shoes\n</intro>",
             "role": "system",
             "injection_position": 0,
             "injection_depth": 4,
@@ -686,7 +686,7 @@
                 },
                 {
                     "identifier": "e4f55121-0b72-4055-a15a-2f19288abe44",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "019f62e8-892f-7002-8fcf-eea637bd577b",
@@ -927,12 +927,11 @@
                 ],
                 "disabled": false,
                 "markdownOnly": true,
-                "promptOnly": false,
+                "promptOnly": true,
                 "runOnEdit": false,
                 "substituteRegex": 0,
                 "minDepth": null,
-                "maxDepth": null,
-                "description": "Display only: $$ shows as spaces on screen, history goes to the model with $$."
+                "maxDepth": null
             },
             {
                 "id": "a51e0001-0000-4000-8000-000000000001",
@@ -943,7 +942,7 @@
                 "placement": [
                     1
                 ],
-                "disabled": false,
+                "disabled": true,
                 "markdownOnly": false,
                 "promptOnly": true,
                 "runOnEdit": false,
@@ -1165,7 +1164,7 @@
             {
                 "id": "968cd0dc-1886-4672-bc30-670e4aedead5",
                 "scriptName": "FF6a5 Ledger: Row breaks",
-                "findRegex": "/(?<=<summary>\\s*🎲[^<]{0,60}<\\/summary>(?:(?!<\\/details>)[\\s\\S])*?)[ \\t]*\\|[ \\t]*(?=(?:Turn|Cast|Items|Status|Titles|Rolls|Reminders|Threads|Goals|Quests|Setups|World|Changed|Thoughts|Last)\\s*:|\\[)/g",
+                "findRegex": "/(?=[ \\t]*\\|[ \\t]*(?=(?:Turn|Cast|Items|Status|Titles|Rolls|Reminders|Threads|Goals|Quests|Setups|World|Changed|Thoughts|Last)\\s*:|\\[))(?<=<summary>\\s*🎲[^<]{0,60}<\\/summary>(?:(?!<\\/details>)[\\s\\S])*?)[ \\t]*\\|[ \\t]*(?=(?:Turn|Cast|Items|Status|Titles|Rolls|Reminders|Threads|Goals|Quests|Setups|World|Changed|Thoughts|Last)\\s*:|\\[)/g",
                 "replaceString": "\n",
                 "trimStrings": [],
                 "placement": [
@@ -1200,7 +1199,7 @@
             {
                 "id": "fe555fb2-c593-4541-a434-1c2c94c8e924",
                 "scriptName": "FF6a5 Ledger: Last strip",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*Last\\s*:\\s*([A-Za-z]+)\\s*[,|]\\s*([^\\n<]+?)[ \\t]*$/gm",
+                "findRegex": "/(?=^[ \\t]*Last\\s*:\\s*(?:[A-Za-z]+)\\s*[,|]\\s*(?:[^\\n<]+?)[ \\t]*$)(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*Last\\s*:\\s*([A-Za-z]+)\\s*[,|]\\s*([^\\n<]+?)[ \\t]*$/gm",
                 "replaceString": "<div class=\"ffl-last ffl-$1\"><span class=\"ffl-tier\">$1</span>$2</div>",
                 "trimStrings": [],
                 "placement": [
@@ -1217,7 +1216,7 @@
             {
                 "id": "43cabd97-b87f-4b2f-8dc2-50ae7196f190",
                 "scriptName": "FF6a5 Ledger: {{user}} card",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*\\[\\s*(?=([^\\s:\\]]))({{user}})\\s*:\\s*([^\\]\\n]*?)\\s*\\][ \\t]*$/gm",
+                "findRegex": "/(?=^[ \\t]*\\[\\s*(?=(?:[^\\s:\\]]))(?:{{user}})\\s*:\\s*(?:[^\\]\\n]*?)\\s*\\][ \\t]*$)(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*\\[\\s*(?=([^\\s:\\]]))({{user}})\\s*:\\s*([^\\]\\n]*?)\\s*\\][ \\t]*$/gm",
                 "replaceString": "<div class=\"ffl-card ffl-user\"><div class=\"ffl-who\"><span class=\"ffl-init\">$1</span>$2</div><div class=\"ffl-main\">$3</div></div>",
                 "trimStrings": [],
                 "placement": [
@@ -1234,7 +1233,7 @@
             {
                 "id": "15a970c7-06e7-46af-b966-a2d3f89f7061",
                 "scriptName": "FF6a5 Ledger: {{char}} card",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*\\[\\s*(?=([^\\s:\\]]))({{char}})\\s*:\\s*([^\\]\\n]*?)\\s*\\][ \\t]*$/gm",
+                "findRegex": "/(?=^[ \\t]*\\[\\s*(?=(?:[^\\s:\\]]))(?:{{char}})\\s*:\\s*(?:[^\\]\\n]*?)\\s*\\][ \\t]*$)(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*\\[\\s*(?=([^\\s:\\]]))({{char}})\\s*:\\s*([^\\]\\n]*?)\\s*\\][ \\t]*$/gm",
                 "replaceString": "<div class=\"ffl-card ffl-char\"><div class=\"ffl-who\"><span class=\"ffl-init\">$1</span>$2</div><div class=\"ffl-main\">$3</div></div>",
                 "trimStrings": [],
                 "placement": [
@@ -1251,7 +1250,7 @@
             {
                 "id": "384f8188-2e73-4eec-9cbe-941176879417",
                 "scriptName": "FF6a5 Ledger: NPC cards",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*\\[\\s*(?=([^\\s:\\]]))([^:\\]\\n<\\[]{1,40}?)\\s*:\\s*([^\\]\\n]*?)\\s*\\][ \\t]*$/gm",
+                "findRegex": "/(?=^[ \\t]*\\[\\s*(?=(?:[^\\s:\\]]))(?:[^:\\]\\n<\\[]{1,40}?)\\s*:\\s*(?:[^\\]\\n]*?)\\s*\\][ \\t]*$)(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*\\[\\s*(?=([^\\s:\\]]))([^:\\]\\n<\\[]{1,40}?)\\s*:\\s*([^\\]\\n]*?)\\s*\\][ \\t]*$/gm",
                 "replaceString": "<div class=\"ffl-card\"><div class=\"ffl-who\"><span class=\"ffl-init\">$1</span>$2</div><div class=\"ffl-main\">$3</div></div>",
                 "trimStrings": [],
                 "placement": [
@@ -1268,7 +1267,7 @@
             {
                 "id": "d358aad9-2406-4e0b-b9be-aa8effc1b87f",
                 "scriptName": "FF6a5 Ledger: Card items",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?);\\s*items\\s*:\\s*([^;<]*?)\\s*(?=;|<\\/div>)/g",
+                "findRegex": "/(?=;\\s*items\\s*:\\s*(?:[^;<]*?)\\s*(?=;|<\\/div>))(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?);\\s*items\\s*:\\s*([^;<]*?)\\s*(?=;|<\\/div>)/g",
                 "replaceString": "</div><div class=\"ffl-sub ffl-f-items\"><span class=\"ffl-k\">items</span><span class=\"ffl-pills\"><span class=\"ffl-pill\">$1</span></span>",
                 "trimStrings": [],
                 "placement": [
@@ -1302,7 +1301,7 @@
             {
                 "id": "af5916e8-0930-49cd-941d-07de97953ee0",
                 "scriptName": "FF6a5 Ledger: Card fields",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?);\\s*(body|status|knows|fibs|thinks)\\s*:\\s*/g",
+                "findRegex": "/(?=;\\s*(?:body|status|knows|fibs|thinks)\\s*:\\s*)(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?);\\s*(body|status|knows|fibs|thinks)\\s*:\\s*/g",
                 "replaceString": "</div><div class=\"ffl-sub ffl-f-$1\"><span class=\"ffl-k\">$1</span>",
                 "trimStrings": [],
                 "placement": [
@@ -1319,7 +1318,7 @@
             {
                 "id": "cc662dff-5d5a-48d2-a851-bb6e6f2a2f03",
                 "scriptName": "FF6a5 Ledger: Rows",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*(Cast|Items|Status|Titles|Rolls|Reminders|Threads|Goals|Quests|Setups|World|Changed|Thoughts)\\s*:\\s*([^\\n<]*?)[ \\t]*$/gm",
+                "findRegex": "/(?=^[ \\t]*(?:Cast|Items|Status|Titles|Rolls|Reminders|Threads|Goals|Quests|Setups|World|Changed|Thoughts)\\s*:\\s*(?:[^\\n<]*?)[ \\t]*$)(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)^[ \\t]*(Cast|Items|Status|Titles|Rolls|Reminders|Threads|Goals|Quests|Setups|World|Changed|Thoughts)\\s*:\\s*([^\\n<]*?)[ \\t]*$/gm",
                 "replaceString": "<div class=\"ffl-row ffl-r-$1\"><span class=\"ffl-lab\">$1</span><span class=\"ffl-val\"><span class=\"ffl-it\">$2</span></span></div>",
                 "trimStrings": [],
                 "placement": [
@@ -1370,7 +1369,7 @@
             {
                 "id": "b3078d41-9970-40e8-abf0-a1315108167b",
                 "scriptName": "FF6a5 Ledger: hot due tags",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)\\s*\\[(hot|due)\\]/g",
+                "findRegex": "/(?=\\s*\\[(?:hot|due)\\])(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?)\\s*\\[(hot|due)\\]/g",
                 "replaceString": "<span class=\"ffl-chip ffl-$1\">$1</span>",
                 "trimStrings": [],
                 "placement": [
@@ -1387,7 +1386,7 @@
             {
                 "id": "e0a4628c-1f28-4227-a9db-3af5fbb11c61",
                 "scriptName": "FF6a5 Ledger: progress",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?),?\\s*\\b(?:step|goal)\\s+(\\d+)\\s+of\\s+(\\d+)/g",
+                "findRegex": "/(?=,?\\s*\\b(?:step|goal)\\s+(?:\\d+)\\s+of\\s+(?:\\d+))(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?),?\\s*\\b(?:step|goal)\\s+(\\d+)\\s+of\\s+(\\d+)/g",
                 "replaceString": "<span class=\"ffl-chip ffl-prog\">$1/$2</span>",
                 "trimStrings": [],
                 "placement": [
@@ -1404,7 +1403,7 @@
             {
                 "id": "74ecc687-b176-41a1-9612-43e086c2f6e6",
                 "scriptName": "FF6a5 Ledger: clock",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?),?\\s*\\b(?:until|at)\\s+((?:Day\\s*#?\\s*\\d+\\s+)?\\d{1,2}:\\d{2}(?:\\s?[AP]M)?)/g",
+                "findRegex": "/(?=,?\\s*\\b(?:until|at)\\s+(?:(?:Day\\s*#?\\s*\\d+\\s+)?\\d{1,2}:\\d{2}(?:\\s?[AP]M)?))(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?),?\\s*\\b(?:until|at)\\s+((?:Day\\s*#?\\s*\\d+\\s+)?\\d{1,2}:\\d{2}(?:\\s?[AP]M)?)/g",
                 "replaceString": "<span class=\"ffl-chip ffl-time\">⏱ $1</span>",
                 "trimStrings": [],
                 "placement": [
@@ -1421,7 +1420,7 @@
             {
                 "id": "18d9d468-c37e-45c6-a7ca-9c37d02859a3",
                 "scriptName": "FF6a5 Ledger: age",
-                "findRegex": "/(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?),?\\s*\\bage\\s+(\\d+)\\b/g",
+                "findRegex": "/(?=,?\\s*\\bage\\s+(?:\\d+)\\b)(?<=class=\"ffl-body\"(?:(?!<\\/details>)[\\s\\S])*?),?\\s*\\bage\\s+(\\d+)\\b/g",
                 "replaceString": "<span class=\"ffl-chip ffl-age\">age $1</span>",
                 "trimStrings": [],
                 "placement": [
