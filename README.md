@@ -37,7 +37,7 @@ Tested on Gemini 4 and GLM 5.3. This is the first public beta, and I need other 
 | Changed | Lasting changes, carried forward every turn |
 | Rolls | This turn's dice, or ∅ |
 
-**It stays cheap.** Rules use the FF6 Micro telegraphic format. A Gate prompt at the very end prints this turn's dice and the prose reminders, so everything above it stays cached. The Context Saver regex strips trackers older than the last 2 turns from the prompt, and reply length follows the moment with no fixed target. The preset is ~3.5k tokens.
+**It stays cheap.** Rules use the FF6 Micro telegraphic format. A Gate prompt at the very end prints this turn's dice and the prose reminders, so everything above it stays cached. The Context Saver regex strips trackers older than the last 2 turns from the prompt, and reply length follows the moment with no fixed target. The preset is ~7.5k tokens.
 
 **The prose rules go after AI tells.** They ban contrast framing, three-item lists, participle tails and a long list of stock phrases. This README follows the same rules, so you can judge the style right here.
 
@@ -103,4 +103,4 @@ No current plans for a relationship tracker module. I find them clunky and they 
 
 ---
 
-**TL;DR:** Do you like FF? Do you like internal states but found it bloated? Do you like Chekhov's gun but hated how it ALWAYS fired a bullet and caused the scene to go awry? Do you like RF prose rules but hate how the damn thing likes to pull fire alarms and heart attacks out the butt? Do you like the GM notebook but hate how it doesn't actually keep track of a scene? Do you want a preset that can do all of that in 7K tokens? Boy do I have it ready for a wider view.
+**TL;DR:** Do you like FF? Do you like internal states but found it bloated? Do you like Chekhov's gun but hated how it ALWAYS fired a bullet and caused the scene to go awry? Do you like RF prose rules but hate how the damn thing likes to pull fire alarms and heart attacks out the butt? Do you like the GM notebook but hate how it doesn't actually keep track of a scene? Do you want a preset that can do all of that in 7.5K tokens? Boy do I have it ready for a wider view.
